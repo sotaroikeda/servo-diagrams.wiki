@@ -10,3 +10,6 @@
 ## webrender
 * [webrender](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
 * [webrender::tiling](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender-tiling.pdf)
+
+## others
+* [Firefox Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
