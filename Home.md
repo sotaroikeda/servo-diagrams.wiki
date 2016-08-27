@@ -8,5 +8,5 @@
 * [ScriptThread](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-script_thread-ScriptThread.pdf)
 
 ## webrender
-* [webrender overview](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
+* [webrender](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
 * [webrender::tiling](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender-tiling.pdf)
