@@ -1,8 +1,8 @@
 ## servo
-* [servo overview ( with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/servo/servo.pdf)
+* [servo (with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/servo/servo.pdf)
 
 ## compositing
-* [IOCompositor ( with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/compositing/compositing-compositor-IOCompositor.pdf)
+* [IOCompositor (with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/compositing/compositing-compositor-IOCompositor.pdf)
 
 ## script
 * [ScriptThread](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-script_thread-ScriptThread.pdf)
