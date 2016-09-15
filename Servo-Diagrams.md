@@ -11,8 +11,11 @@
 * [webrender](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
 * [webrender::tiling](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender-tiling.pdf)
 
+## ipc_channel
+* [ipc_channel::ipc::channel()](https://github.com/sotaroikeda/servo-diagrams/blob/master/ipc_channel/ipc_channel-ipc-channel.pdf)
+
 ## rust
-* [std::sync::mpsc::channel](https://github.com/sotaroikeda/servo-diagrams/blob/master/rust/std-sync-mpsc-channel.pdf)
+* [std::sync::mpsc::channel()](https://github.com/sotaroikeda/servo-diagrams/blob/master/rust/std-sync-mpsc-channel.pdf)
 
 ## others
 * [Firefox Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
