@@ -5,7 +5,8 @@
 * [IOCompositor (with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/compositing/compositing-compositor-IOCompositor.pdf)
 
 ## script
-* [ScriptThread](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-script_thread-ScriptThread.pdf)
+* script::script_thread
+ * [ScriptThread](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-script_thread-ScriptThread.pdf)
 * script::dom
  * [CanvasRenderingContext2D](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-dom-canvasrenderingcontext2d-CanvasRenderingContext2D.pdf)
 
