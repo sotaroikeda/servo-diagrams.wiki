@@ -9,6 +9,7 @@
  * [ScriptThread](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-script_thread-ScriptThread.pdf)
 * script::dom
  * [CanvasRenderingContext2D](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-dom-canvasrenderingcontext2d-CanvasRenderingContext2D.pdf)
+ * [WebGLRenderingContext](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-dom-webglrenderingcontext-WebGLRenderingContext.pdf)
 
 ## webrender
 * [webrender](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
