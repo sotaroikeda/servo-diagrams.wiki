@@ -25,4 +25,5 @@
 * [Firefox Diagrams](https://github.com/sotaroikeda/firefox-diagrams/wiki/Firefox-Diagrams)
 
 ## external links
+* [webrender/wiki](https://github.com/servo/webrender/wiki)
 * [Webrender-Overview](https://github.com/servo/servo/wiki/Webrender-Overview)
