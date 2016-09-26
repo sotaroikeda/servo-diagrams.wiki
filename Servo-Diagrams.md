@@ -11,6 +11,9 @@
  * [CanvasRenderingContext2D](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-dom-canvasrenderingcontext2d-CanvasRenderingContext2D.pdf)
  * [WebGLRenderingContext](https://github.com/sotaroikeda/servo-diagrams/blob/master/script/script-dom-webglrenderingcontext-WebGLRenderingContext.pdf)
 
+## gfx
+* [FontCacheThread (with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/gfx/gfx-font_cache_thread-FontCacheThread.pdf)
+
 ## webrender
 * [webrender](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
 * [webrender::tiling](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender-tiling.pdf)
