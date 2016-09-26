@@ -17,6 +17,7 @@
 ## webrender
 * [webrender](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
 * [webrender::tiling](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender-tiling.pdf)
+* [webrender_traits:RenderApi::add_raw_font()](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender_traits-RenderApi-add_raw_font.pdf)
 
 ## ipc_channel
 * [ipc_channel::ipc::channel()](https://github.com/sotaroikeda/servo-diagrams/blob/master/ipc_channel/ipc_channel-ipc-channel.pdf)
