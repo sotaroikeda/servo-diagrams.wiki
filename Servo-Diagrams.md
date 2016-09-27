@@ -14,6 +14,9 @@
 ## gfx
 * [FontCacheThread (with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/gfx/gfx-font_cache_thread-FontCacheThread.pdf)
 
+## net
+* [ImageCacheThread (with webrender)](https://github.com/sotaroikeda/servo-diagrams/blob/master/net/net_traits-image_cache_thread-ImageCacheThread.pdf)
+
 ## webrender
 * [webrender](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender.pdf)
 * [webrender::tiling](https://github.com/sotaroikeda/servo-diagrams/blob/master/webrender/webrender-tiling.pdf)
