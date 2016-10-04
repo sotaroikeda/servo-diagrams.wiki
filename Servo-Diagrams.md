@@ -24,6 +24,7 @@
 
 ## ipc_channel
 * [ipc_channel::ipc::channel()](https://github.com/sotaroikeda/servo-diagrams/blob/master/ipc_channel/ipc_channel-ipc-channel.pdf)
+* [ipc_channel::ipc::IpcSharedMemory](https://github.com/sotaroikeda/servo-diagrams/blob/master/ipc_channel/ipc_channel-ipc-IpcSharedMemory.pdf)
 
 ## rust
 * [std::sync::mpsc::channel()](https://github.com/sotaroikeda/servo-diagrams/blob/master/rust/std-sync-mpsc-channel.pdf)
